@@ -88,7 +88,7 @@ export function Editor({t}:{t:Words}){
  return <div data-capability="handover" data-operation="handover" data-state={ready?'ready':'idle'}><ToolFrame label={t.edit} id="handover" optionsLabel={t.options} options={options} input={<>
  <h2 className="text-heading">{t.edit}</h2><Fields columns={3}>{field('area')}{field('date','date')}{field('shift')}</Fields>
  {groups.map(editor)}
- {ready?<PrimaryAction onClick={()=>exportLog('print')}>{t.print}</PrimaryAction>:<p>{t.enter}</p>}
+ {ready?<PrimaryAction onClick={()=>exportLog('print')}>{t.print}</PrimaryAction>:<PrimaryAction onClick={()=>document.getElementById("area")?.focus()}>{t.enter}</PrimaryAction>}
  {error&&<p role="alert">{error}</p>}
  {ready&&<div className="ss-cluster exports"><button onClick={()=>exportLog('html')}>{t.html}</button><button onClick={()=>exportLog('csv')}>{t.csv}</button><a className="jump" href="#copy">{t.preview}</a></div>}
  {problem&&<aside role="alert">{t[problem]} <button onClick={()=>{if(problem==='failed'){store(d)}else if(action==='overwrite')proceed();else act('overwrite')}}>{problem==='failed'?t.retry:action==='overwrite'?t.replace:t.overwrite}</button>{action==='overwrite'&&<button onClick={()=>act('')}>{t.cancel}</button>}</aside>}

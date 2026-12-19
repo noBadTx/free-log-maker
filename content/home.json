@@ -5,7 +5,7 @@
   "heroText": "Use Free Log Maker to give the incoming shift a record they can work from when the outgoing shift leaves. Make a personal shift handover log at no cost and without an account.",
   "ctas": [
     {
-      "label": "Make a handover log",
+      "label": "Add shift details to print",
       "href": "/#editor",
       "primary": true
     }
