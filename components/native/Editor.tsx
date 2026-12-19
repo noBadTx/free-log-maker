@@ -78,15 +78,17 @@ export function Editor({t}:{t:Words}){
  })}
  <div className="ss-cluster"><button type="button" onClick={add}>{tasks?t.addTask:t.addStatus}</button>{undo?.g===g&&<button type="button" onClick={()=>{const rows=[...d[g]];rows.splice(undo.i,undo.sole&&!populated(rows[0],g)?1:0,undo.r);update({[g]:rows});remember(null)}}>{t.undo}</button>}</div></details>
  }
- const options=<><Fields columns={2}>{field('title')}{field('time','time')}</Fields>{field('notes')}
+ const options=<>
+ {!ready&&!problem&&JSON.stringify(d)===JSON.stringify(blank())&&<div className="ss-cluster"><button type="button" data-shipsite-example="handover" onClick={example}>{t.example}</button><small data-shipsite-example-credit="handover">{t.exampleCredit}</small></div>}
+ <details><summary>{t.leads}</summary><Fields columns={2}>{field('outgoing')}{field('incoming')}</Fields></details>
+ <Fields columns={2}>{field('title')}{field('time','time')}</Fields>{field('notes')}
  <Fields columns={2}>{groups.map(g=><Field key={g} label={g==='statuses'?t.extraStatus:t.extraTask} htmlFor={'extra-'+g}><select id={'extra-'+g} value={d.extra[g]} onChange={e=>update({extra:{...d.extra,[g]:Number(e.target.value)}})}>{Array.from({length:11},(_,i)=><option key={i}>{i}</option>)}</select></Field>)}</Fields>
  <p>{t.local}</p><div className="ss-cluster"><button onClick={()=>{act('');if(store(d))say(t.saved)}}>{t.save}</button><button onClick={()=>act('load')}>{t.load}</button>{ready&&<button onClick={()=>act('start')}>{t.start}</button>}<button onClick={()=>act('clear')}>{t.clear}</button></div>
  {action&&action!=='overwrite'&&<div className="confirm"><p>{action==='start'?t.retain:action==='clear'?t.confirmClear:t.confirmLoad}</p>{action==='start'&&<label><input type="checkbox" checked={kept} onChange={e=>confirm(e.target.checked)}/> {t.copied}</label>}<div className="ss-cluster"><button disabled={action==='start'&&!kept} onClick={proceed}>{action==='clear'?t.clear:t.replace}</button><button onClick={()=>act('')}>{t.cancel}</button></div></div>}<p role="status">{message}</p></>
  return <div data-capability="handover" data-operation="handover" data-state={ready?'ready':'idle'}><ToolFrame label={t.edit} id="handover" optionsLabel={t.options} options={options} input={<>
  <h2 className="text-heading">{t.edit}</h2><Fields columns={3}>{field('area')}{field('date','date')}{field('shift')}</Fields>
- <details><summary>{t.leads}</summary><Fields columns={2}>{field('outgoing')}{field('incoming')}</Fields></details>{groups.map(editor)}
+ {groups.map(editor)}
  <PrimaryAction aria-disabled={!ready} onClick={()=>exportLog('print')}>{ready?t.print:t.enter}</PrimaryAction>
- {!ready&&!problem&&JSON.stringify(d)===JSON.stringify(blank())&&<div className="ss-cluster"><button type="button" data-shipsite-example="handover" onClick={example}>{t.example}</button><small data-shipsite-example-credit="handover">{t.exampleCredit}</small></div>}
  {error&&<p role="alert">{error}</p>}
  {ready&&<div className="ss-cluster exports"><button onClick={()=>exportLog('html')}>{t.html}</button><button onClick={()=>exportLog('csv')}>{t.csv}</button><a className="jump" href="#copy">{t.preview}</a></div>}
  {problem&&<aside role="alert">{t[problem]} <button onClick={()=>{if(problem==='failed'){store(d)}else if(action==='overwrite')proceed();else act('overwrite')}}>{problem==='failed'?t.retry:action==='overwrite'?t.replace:t.overwrite}</button>{action==='overwrite'&&<button onClick={()=>act('')}>{t.cancel}</button>}</aside>}
