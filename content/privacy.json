@@ -8,53 +8,27 @@
     {
       "id": "free-records",
       "title": "Drafts and exported copies",
-      "body": "The free editor processes what you enter in your browser and does not upload your record. Local drafts use browser storage; downloads go to the location you choose or to your device’s default download folder.",
-      "items": [
-        {
-          "title": "Remove a local draft",
-          "body": "Clear this site’s data in your browser settings. Do this only after keeping any record you need, since clearing browser storage can remove the draft."
-        },
-        {
-          "title": "Manage copies you share",
-          "body": "Delete exported files separately from the places you saved them. Clearing browser data does not delete printed copies or files someone else received."
-        }
-      ]
+      "body": "The [handover editor](/) keeps the editable draft in local storage in this browser. Anyone using the same browser profile may be able to open it. Downloads go to the folder you select or your device’s default download location. Clearing site data won’t remove those files."
     },
     {
       "id": "usage",
       "title": "Usage and cookies",
-      "body": "The site counts activity such as editor starts and exports in aggregate, without including the content of your log. It does not use advertising or tracking cookies.",
-      "items": [
-        {
-          "title": "Essential cookies",
-          "body": "See the [cookie policy](/cookies/) for browser storage and cookies used for sign-in and checkout."
-        }
-      ]
+      "body": "The site counts activity such as editor starts and exports in aggregate, without recording shift details. It uses no advertising or tracking cookies. See the [cookie policy](/cookies/) for how these counts work."
     },
     {
       "id": "paid-data",
       "title": "Accounts and payments",
-      "body": "For paid services, the sign-in provider processes your email for account access, purchases, receipts and notices. Account email is kept while your account is open and deleted on request after closure.",
-      "items": [
-        {
-          "title": "Shared archives",
-          "body": "If you save a record to a paid workspace, it is stored online so authorized members can access it."
-        },
-        {
-          "title": "Hosted checkout",
-          "body": "The payment provider holds your card details and uses them to take payment. The site does not hold your card details."
-        }
-      ]
+      "body": "The free editor doesn’t require an account. For paid services, the sign-in provider processes account email for access, purchases, receipts and notices. The operator keeps it while the account is open and deletes it on request after closure."
     },
     {
       "id": "rights",
       "title": "Questions and data rights",
-      "body": "The owner keeps what you send through the [contact form](/contact/) to handle your message. Use the same form to request access, correction or deletion of personal data the site holds, or to ask how it is used."
+      "body": "The owner keeps the message and any reply address you send through the [contact form](/contact/) to handle your request. Use that form to ask about personal data held by the site or request access, correction or deletion."
     },
     {
       "id": "your-files",
-      "title": "Your Files",
-      "body": "Processing that runs on your device uploads no file. The site records only an anonymous summary of each job (such as its length, format and whether it succeeded), never a file's content or name."
+      "title": "Your files",
+      "body": "Processing runs on your device. The editor uploads neither your shift log nor your files. Only anonymous job information, such as whether an export succeeded, is recorded, never file names or contents."
     }
   ],
   "schema": {

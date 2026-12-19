@@ -2,40 +2,28 @@
   "title": "Free Log Maker Pricing",
   "description": "Compare plans for individual shift records, a shared crew workspace, or handovers across several workspaces.",
   "h1": "Pricing",
-  "heroText": "Make your own handover log for free, or choose a paid plan when your crew needs to share records across shifts.",
-  "ctas": [],
+  "heroText": "Make your own handover log for free. Shared workspaces are not yet available.",
+  "ctas": [{"label":"Open the shift handover editor","href":"/"}],
   "sections": [
     {
       "id": "plans",
-      "title": "Choose a plan",
-      "body": "This is an independent site run by its owner.",
+      "title": "Free personal log",
+      "body": "No account or card required. This is an independent site run by its owner.",
       "items": [
         {
-          "title": "Free",
-          "body": "$0. Prepare a handover in your browser, print it or save as PDF, and export offline HTML or CSV. Keep a local draft and carry forward only unfinished items."
+          "title": "Record a shift",
+          "body": "Keep a draft in this browser and carry unfinished work into the next shift."
         },
         {
-          "title": "Team",
-          "body": "$5 for your first month, for new customers only; then $9 per month."
-        },
-        {
-          "title": "Team",
-          "body": "Billed $89 yearly."
-        },
-        {
-          "title": "Operations",
-          "body": "$29 per month."
-        },
-        {
-          "title": "Operations",
-          "body": "Billed $290 yearly."
+          "title": "Take a copy",
+          "body": "Print or save as PDF, download an offline HTML record or export rows as CSV."
         }
       ]
     },
     {
       "id": "compare",
-      "title": "Compare plan limits",
-      "body": "Your billing interval does not change your plan limits.",
+      "title": "Shared workspaces: coming soon",
+      "body": "Team and Operations are planned options for crews that need a shared record. Neither is available to buy today.",
       "table": {
         "caption": "Shared handover capacity",
         "columns": [
@@ -71,16 +59,16 @@
   ],
   "faq": [
     {
-      "question": "How often am I charged?",
-      "answer": "Your subscription renews on the billing interval you choose until you cancel."
+      "question": "Does the free plan expire?",
+      "answer": "The editor is not a trial. You can start a new handover without signing up for a subscription."
     },
     {
-      "question": "How do I stop the next charge?",
-      "answer": "Cancel before your next renewal. If you need help with your subscription, use the [billing contact form](/contact/)."
+      "question": "Can a colleague open my draft on another device?",
+      "answer": "No. Give them a downloaded copy instead. Changes to the draft won’t update an earlier export."
     },
     {
-      "question": "How do I request a refund?",
-      "answer": "See the [refund policy](/refund/) for what to include with your request."
+      "question": "Can I keep records for several shifts?",
+      "answer": "Export each shift before starting the next one. The editor keeps one current draft, not an archive."
     }
   ],
   "schema": {

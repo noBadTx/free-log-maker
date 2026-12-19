@@ -7,48 +7,48 @@
   "sections": [
     {
       "id": "acceptable-use",
-      "title": "Acceptable Use",
-      "body": "Use the site lawfully. Only process files and content you have the right to use, do not use it to infringe anyone else's copyright or other rights, do not try to disrupt, overload or get around how the site works, and do not scrape it at volume with automated tools. Use that breaks these rules may be blocked."
+      "title": "Acceptable use",
+      "body": "Use the [shift handover editor](/) lawfully and only with information and files you have the right to use. Don’t infringe anyone’s copyright or other rights. Do not disrupt or overload the service, bypass its controls or use automated tools to scrape it at volume. The operator may block use that breaks these rules."
     },
     {
       "id": "warranty-boundary",
-      "title": "Warranty Boundary",
-      "body": "The site is provided “as is”, without warranties of any kind, express or implied, including accuracy of results, fitness for a particular purpose, or uninterrupted availability. Treat results as a starting point and check them before relying on them for anything important."
+      "title": "Warranty limits",
+      "body": "The site is provided as is, without express or implied warranties of any kind, including accuracy, fitness for a particular purpose or uninterrupted availability. Check equipment conditions and confirm task owners before relying on a handover. A review mark alone cannot establish that work is safe."
     },
     {
       "id": "liability",
       "title": "Liability",
-      "body": "To the extent the law allows, the operator is not liable for any indirect, incidental or consequential loss arising from using or being unable to use the site, including loss of data or files. Keep a copy of your original files."
+      "body": "To the extent permitted by law, the operator is not liable for indirect, incidental or consequential losses arising from use of the site or inability to use it. This includes lost files or data. Keep original records and export a copy before clearing browser data."
     },
     {
       "id": "termination",
       "title": "Termination",
-      "body": "You can stop using the site at any time. The operator may suspend or end access for use that breaks these terms, and may change or close the site or any feature of it; what happens to the remaining period of a paid plan is set out in the refund policy."
+      "body": "You may stop using the site at any time. The operator may suspend or end access for violations of these terms and may change or close the service or any feature. The [refund policy](/refund/) covers remaining time on a paid plan."
     },
     {
       "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "title": "Non-affiliation",
+      "body": "This independent, unofficial site has no affiliation with, sponsorship from or endorsement by the owners of products or trademarks it describes. All trademarks belong to their respective owners."
     },
     {
       "id": "terms",
-      "title": "Terms",
-      "body": "By using Free Log Maker you agree to these terms. If you do not agree, please stop using the site. The basic tool is free to use; use beyond the free allowance needs an account, and the price, renewal, cancellation and refund of a paid plan are as stated on the pricing page and in the refund policy."
+      "title": "Agreement and plans",
+      "body": "Using Free Log Maker means you agree to these terms. If you disagree, stop using the site. The personal editor is free. Use beyond the free allowance requires an account. See [pricing](/pricing/) for plan availability and prices and the [refund policy](/refund/) for renewal, cancellation and refund conditions."
     },
     {
       "id": "your-content",
-      "title": "Your Content",
-      "body": "Files, text and settings you provide stay yours. The site uses them only to do the processing you asked for, and processing that runs in your browser does not send your content to the operator. You are responsible for the content you provide and for how you use the results."
+      "title": "Your content",
+      "body": "Your shift entries, files and settings remain yours. The site uses them only to carry out the processing you request. Work done in the browser does not send your log to the operator. You are responsible for what you enter and how you share or use the resulting records."
     },
     {
       "id": "intellectual-property",
-      "title": "Intellectual Property",
-      "body": "The site's text, design, code and images belong to the operator of Free Log Maker or its licensors. You may use the results you create with the site's tools for personal or commercial purposes; you may not copy or resell the site itself without permission."
+      "title": "Intellectual property",
+      "body": "The site’s text, design, images and code belong to the operator or its licensors. You may use records you create for personal or commercial purposes. You may not copy or resell the site itself without permission."
     },
     {
       "id": "changes-to-these-terms",
-      "title": "Changes To These Terms",
-      "body": "These terms may change as the site changes. The updated terms are published on this page and apply from then on; continuing to use the site after an update means you accept them."
+      "title": "Changes to these terms",
+      "body": "The terms may change as the service changes. Updated terms take effect when published here. Continuing to use the site after publication means you accept the changes."
     }
   ],
   "schema": {

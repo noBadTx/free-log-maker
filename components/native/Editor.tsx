@@ -43,6 +43,11 @@ export function Editor({t}:{t:Words}){
  const data={...d,...p};current.current=data;dirty.current=true;set(data);say('');ask('');confirm(false);alert('')
  if(!ready&&used(data)){track('task_start',{tool:'handover'});track('task_complete',{tool:'handover'})}
  }
+ function example(){
+ if(ready||problem)return
+ remember(null)
+ update({...blank(),title:t.sampleTitle,area:t.sampleArea,date:'2026-12-18',shift:t.sampleShift,outgoing:t.sampleLead,incoming:t.sampleOwner,time:'05:50',statuses:[{...blankRow(),object:t.sampleObject,status:t.sampleStatus,note:t.sampleNote}],tasks:[{...blankRow(),item:t.sampleItem,owner:t.sampleOwner,next:t.sampleNext,progress:'open'}]})
+ }
  function act(which:string){ask(which);confirm(false);say('')}
  function proceed(){
  if(action==='load'){restore();ask('');return}
@@ -81,6 +86,7 @@ export function Editor({t}:{t:Words}){
  <h2 className="text-heading">{t.edit}</h2><Fields columns={3}>{field('area')}{field('date','date')}{field('shift')}</Fields>
  <details><summary>{t.leads}</summary><Fields columns={2}>{field('outgoing')}{field('incoming')}</Fields></details>{groups.map(editor)}
  <PrimaryAction aria-disabled={!ready} onClick={()=>exportLog('print')}>{ready?t.print:t.enter}</PrimaryAction>
+ {!ready&&!problem&&JSON.stringify(d)===JSON.stringify(blank())&&<div className="ss-cluster"><button type="button" data-shipsite-example="handover" onClick={example}>{t.example}</button><small data-shipsite-example-credit="handover">{t.exampleCredit}</small></div>}
  {error&&<p role="alert">{error}</p>}
  {ready&&<div className="ss-cluster exports"><button onClick={()=>exportLog('html')}>{t.html}</button><button onClick={()=>exportLog('csv')}>{t.csv}</button><a className="jump" href="#copy">{t.preview}</a></div>}
  {problem&&<aside role="alert">{t[problem]} <button onClick={()=>{if(problem==='failed'){store(d)}else if(action==='overwrite')proceed();else act('overwrite')}}>{problem==='failed'?t.retry:action==='overwrite'?t.replace:t.overwrite}</button>{action==='overwrite'&&<button onClick={()=>act('')}>{t.cancel}</button>}</aside>}

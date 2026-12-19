@@ -14,100 +14,100 @@
     {
       "id": "editor",
       "title": "Your handover log",
-      "body": "Use the live preview to see how your entries read as a single record. For a common place to find past shifts, see the [team archive plans](/pricing/)."
+      "body": "Enter a work area to see the record take shape. Check the preview as you add details. The [free plan](/pricing/) includes printing and both download formats."
     },
     {
       "id": "record-fields",
       "title": "What to record",
-      "body": "Write for the person taking over, not for someone who watched the whole shift. This example uses a fictional returns desk.",
+      "body": "Write for the person walking in, who may not know what changed since yesterday. Here’s how a returns desk might record a printer fault and an upcoming pickup.",
       "items": [
         {
           "title": "Identify the shift",
-          "body": "Put the date, shift, work area and both leads’ names at the top. Use the name staff actually use, such as ‘West returns desk,’ rather than a department name that covers several desks."
+          "body": "Use a work area your team will recognize, such as West returns desk. Add the date and shift, then enter the outgoing and incoming leads so someone reading the log tomorrow knows who handed over to whom."
         },
         {
           "title": "Describe equipment status",
-          "body": "Give each object its own status and note. For example: ‘Label printer 2: offline. Labels sent to the front desk since 14:10.’ Name the individual unit so the reader can distinguish it from another printer."
+          "body": "Add a status row for Label printer 2. Enter Offline under Status and put the workaround in Notes: ‘Front desk has printed our labels since 14:10.’ Use a separate row for each unit so the next lead can see which one needs attention."
         },
         {
-          "title": "Assign open items",
-          "body": "Name the task owner and write a next action they can start. For ‘Three returns awaiting pickup,’ assign Morgan to check the carrier list at 16:00. Mark progress as Open, In progress or Done."
+          "title": "Give each task an owner",
+          "body": "Under Open items, enter ‘Three returns awaiting pickup.’ Put Morgan under Owner and ‘Check the carrier list at 16:00’ under Next step. A time and a specific action make it clear when to follow up."
         },
         {
           "title": "Use notes for context",
-          "body": "Record a change that affects several entries once in the handover notes. If a supplier moved its pickup window, explain which date the new timing starts rather than copying it onto every row."
+          "body": "If the supplier has moved its pickup window for the whole desk, use Handover notes to explain when the new schedule starts. Keep details that affect just one task on that row."
         },
         {
-          "title": "Leave unknowns visible",
-          "body": "If you don’t know how far a task has progressed, leave progress unset. The record shows that it hasn’t been selected, so nobody has to guess what a blank means."
+          "title": "Distinguish unknown from open",
+          "body": "Choose Open, In progress or Done when you know how far the task has moved. Otherwise leave Progress at Not selected. That tells the next lead to check rather than assume work hasn’t started."
         }
       ]
     },
     {
       "id": "review-together",
       "title": "Review the log together",
-      "body": "The [UK Health and Safety Executive’s handover guidance](https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm) separates preparation, information exchange and the incoming team’s cross-check (read December 19, 2026). Use the record to support that conversation, not replace it.",
+      "body": "The [UK Health and Safety Executive’s handover guidance](https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm) separates preparation, information exchange and the incoming team’s cross-check (read December 19, 2026). Use the log to guide that conversation.",
       "steps": [
         {
           "title": "Talk through the exceptions",
-          "body": "Start with what changed. In the returns desk example, ask where the queued labels went and whether any still need printing before the next pickup."
+          "body": "Start with what changed. At the returns desk, ask where the queued labels went and whether anyone still needs to pick them up from the front desk."
         },
         {
           "title": "Mark the rows you checked",
-          "body": "Use the two sets of row marks as a review checklist: one for status and one for follow-up work. Leave a row unmarked if you still need to confirm something about it."
+          "body": "Tick Reviewed on each status row and task as you confirm the details. You can confirm the printer fault and still leave the pickup task unchecked until Morgan agrees to take it."
         },
         {
-          "title": "Recheck edited rows",
-          "body": "If a detail changes after a row is reviewed, its review mark clears. Check the revised detail with the next lead before marking it again."
+          "title": "Recheck after an edit",
+          "body": "Changing a reviewed row clears its mark. If the carrier calls to move the pickup earlier, update the next step, agree on the new time and check that row again."
         },
         {
           "title": "Note when you spoke",
-          "body": "Enter the confirmation time if it helps place the handover in context. Review marks are entered by the people using the log; they are not digital signatures."
+          "body": "Enter the confirmation time to show when the leads compared notes. The checkboxes record your review, not a verified identity or digital signature."
         }
       ]
     },
     {
       "id": "print-save-and-share",
       "title": "Give the next shift a copy",
-      "body": "Use print preview to check page breaks and long notes before handing the record over. An export captures the log as it stands then; later edits do not change a copy someone already received.",
+      "body": "Decide how the incoming lead will use the record. Each copy captures the entries at the moment you make it. If you change an assignment later, send a fresh copy.",
       "items": [
         {
           "title": "Print or save as PDF",
-          "body": "Choose a printer or a PDF destination if your device offers one. The [browser printing documentation](https://developer.mozilla.org/en-US/docs/Web/API/Window/print) describes the dialog that opens (read December 19, 2026). Closing it doesn’t confirm that you saved a copy."
+          "body": "For handwritten updates, add blank status or task rows in More options. Choose Print log (PDF option) and check page breaks in the [browser print dialog](https://developer.mozilla.org/en-US/docs/Web/API/Window/print) (read December 19, 2026). Select a printer or a PDF destination if your device offers one."
         },
         {
           "title": "Download HTML for offline reading",
-          "body": "Open the file in a browser without a connection. Send the file itself rather than the editor’s address so the next lead can read the record on another device."
+          "body": "Send the downloaded file itself, not the address of this editor. The next lead can open the HTML file in a browser on a different device without a connection."
         },
         {
           "title": "Use CSV for a spreadsheet",
-          "body": "Choose CSV to work with the entries in a spreadsheet. Check the opened file before sending it, especially if your spreadsheet reformats dates or numbers."
+          "body": "Choose Download CSV to work with individual rows. Check the imported values before sorting, especially dates and equipment numbers that your spreadsheet might reformat."
         },
         {
           "title": "Check the delivered copy",
-          "body": "Confirm both kinds of rows and their review marks are there. If the last page is cut off or a file won’t open, [tell us what happened](/contact/) without including staff or site details."
+          "body": "Look for the last note, both kinds of rows and their review marks. If a file won’t open or the last page cuts off, [tell us what happened](/contact/) without including staff or site details."
         }
       ]
     },
     {
       "id": "next-shift",
       "title": "Start the next shift",
-      "body": "Save the previous record before replacing it. Carry forward only unfinished items so completed work stays with the shift that closed it.",
+      "body": "Keep a copy of the finished log first. Choose Start next shift, confirm you’ve kept the copy and select Replace current log. Cancel if you still need to print or download it.",
       "steps": [
         {
           "title": "Set up the new record",
-          "body": "The title and area stay in place. Add the new shift details and record the current conditions instead of assuming yesterday’s status still applies."
+          "body": "The log title and work area stay in place. Enter the new date, shift and leads, then check the equipment again before recording its current status."
         },
         {
-          "title": "Check work that moved forward",
-          "body": "Review marks don’t carry over. Confirm who has each pending task now, especially when the named person is leaving or a delivery window has changed."
+          "title": "Check the work that moved forward",
+          "body": "Items marked Done stay behind. The others carry over without their review marks. Confirm that each owner is still on duty and update the next step if the schedule has changed."
         }
       ]
     },
     {
       "id": "drafts",
       "title": "Keep the draft in reach",
-      "body": "A draft stays in this browser, not in a shared account. If you switch devices or use a shared workstation, read [how drafts and downloads are stored](/privacy/) and [how the editor works](/about/) before relying on the draft."
+      "body": "The editor saves one draft in this browser. If another tab changes it, download your edits before loading or replacing that draft. On shared devices, use Clear draft when you finish. Read [how drafts and downloads are stored](/privacy/) and [what the editor keeps](/about/)."
     },
     {
       "id": "operator",
@@ -117,7 +117,7 @@
     {
       "id": "start",
       "title": "Ready for handover?",
-      "body": "Start with the shift you’re handing over."
+      "body": "Begin with the work area your next shift will take over."
     }
   ],
   "schema": {

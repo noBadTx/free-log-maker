@@ -7,13 +7,13 @@
   "sections": [
     {
       "id": "cookies",
-      "title": "Cookies",
-      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
+      "title": "Cookies and local storage",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. Before introducing analytics or advertising cookies, the operator will update this policy and collect consent. The live site counts page views and clicks in aggregate without cookies, identifiers or device storage. These counts aren’t linked to you or to each other. Browsers sending Do Not Track or Global Privacy Control are excluded.\n\nThe [shift handover editor](/) uses local storage for your editable draft. Export it before clearing site data. Clearing the draft does not remove downloaded copies."
     },
     {
       "id": "non-affiliation",
-      "title": "Non-Affiliation",
-      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
+      "title": "Non-affiliation",
+      "body": "This independent, unofficial site is not affiliated with, sponsored by or endorsed by the owners of any products or trademarks it describes. Trademarks belong to their respective owners."
     }
   ],
   "schema": {

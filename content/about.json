@@ -8,17 +8,17 @@
     {
       "id": "method",
       "title": "How the editor works",
-      "body": "The [handover editor](/) takes shift details, status rows, assigned work and review marks, and turns them into a preview, a printable record and downloadable files. The free editor runs in your browser, so a local draft does not follow you to another browser or device."
+      "body": "Type an area or shift into the [handover editor](/) and the record starts taking shape. Status rows explain the condition of each machine or work area. Task rows name the next step and who owns it. Print the record or download HTML for reading and CSV for a spreadsheet. Only the browser where you worked keeps the editable draft."
     },
     {
       "id": "scope",
       "title": "Where the log stops",
-      "body": "The log does not verify site conditions or decide who is qualified to take over. Use it alongside your workplace’s handover procedure."
+      "body": "A review mark records a check by a person. The editor can’t verify equipment conditions or decide who is qualified to take over. Follow your workplace’s handover procedure."
     },
     {
       "id": "operator",
       "title": "Who runs the site",
-      "body": "This is an independent site run by its owner. It is not affiliated with the brands it mentions; you can [contact the owner](/contact/) through the site’s message form."
+      "body": "This is an independent site run by its owner. It is not affiliated with the brands it mentions. Use the message form to [contact the owner](/contact/)."
     }
   ],
   "schema": {

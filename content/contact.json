@@ -8,35 +8,35 @@
     {
       "id": "message-details",
       "title": "What to include",
-      "body": "Use made-up entries to illustrate an issue rather than sending a real shift log.",
+      "body": "Use invented names and machine numbers rather than sending a real shift log.",
       "items": [
         {
           "title": "Editor or export problem",
-          "body": "Name your browser and device, the entries that reproduce the problem, what you expected and what happened. For an export, say which format you chose."
+          "body": "Name your browser and device. Describe what you entered in the [handover editor](/), what you expected and what happened instead. For an export, specify print, HTML or CSV."
         },
         {
           "title": "Feature suggestion",
-          "body": "Describe the handover step you couldn’t finish and what you did instead."
+          "body": "Describe the step you couldn’t complete during handover and how your crew handles it now."
         },
         {
           "title": "Billing question",
-          "body": "Include the order reference and the email used at checkout. Do not include card details."
+          "body": "The editor is free. If you see an unexpected charge, give the date, amount and receipt reference. Leave out card details."
         },
         {
           "title": "Privacy request",
-          "body": "Say what data your request covers and what you want done with it. See the [privacy policy](/privacy/) for the kinds of data the site uses."
+          "body": "Identify the information involved and the change you’re requesting. The [privacy policy](/privacy/) explains where the draft and support messages are stored."
         }
       ]
     },
     {
       "id": "support-boundary",
       "title": "What support cannot do",
-      "body": "Support cannot settle shift assignments or interpret workplace procedures. For those questions, speak to your workplace lead; for tool questions, you can also check [how the handover editor works](/about/)."
+      "body": "The owner cannot recover a cleared local draft, settle assignments or interpret workplace procedures. Confirm operational decisions with your shift lead. For the editor’s scope, read [how the handover editor works](/about/)."
     },
     {
       "id": "operator",
       "title": "Site operator",
-      "body": "This is an independent site run by its owner."
+      "body": "This is an independent site run by its owner. It is not affiliated with the brands it mentions."
     }
   ],
   "schema": {
