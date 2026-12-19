@@ -11,6 +11,11 @@
       "body": "Type an area or shift into the [handover editor](/) and the record starts taking shape. Status rows explain the condition of each machine or work area. Task rows name the next step and who owns it. Print the record or download HTML for reading and CSV for a spreadsheet. Only the browser where you worked keeps the editable draft."
     },
     {
+      "id": "handover-example",
+      "title": "A shift handover example",
+      "body": "Vague note: “Pump acting up. Check later.”\nEquipment status: Pump 2 is out of service after a seal leak at 06:40. Pump 1 is running.\nNext action: Maya Chen will call maintenance at 07:30 and record the expected repair time."
+    },
+    {
       "id": "scope",
       "title": "Where the log stops",
       "body": "A review mark records a check by a person. The editor can’t verify equipment conditions or decide who is qualified to take over. Follow your workplace’s handover procedure."
