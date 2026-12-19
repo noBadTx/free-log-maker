@@ -13,7 +13,7 @@
     {
       "id": "handover-example",
       "title": "A shift handover example",
-      "body": "Vague note: “Pump acting up. Check later.”\nEquipment status: Pump 2 is out of service after a seal leak at 06:40. Pump 1 is running.\nNext action: Maya Chen will call maintenance at 07:30 and record the expected repair time."
+      "body": "Vague note: “Pump acting up. Check later.”\nEquipment status: Pump 2 is out of service after a seal leak at 06:40. Pump 1 is running.\nNext action: Maya Chen will call maintenance at 07:30 about Pump 2 and record the expected repair time."
     },
     {
       "id": "scope",
