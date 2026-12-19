@@ -3,7 +3,7 @@
   "description": "Send a message about your handover record, a feature suggestion, billing or a privacy request.",
   "h1": "Contact Free Log Maker",
   "heroText": "Use the form on this page to send a message to the site owner. Leave a reply address if you want a response. There is no fixed response time.",
-  "ctas": [],
+  "ctas": [{"label":"Open the shift handover editor","href":"/"}],
   "sections": [
     {
       "id": "message-details",
