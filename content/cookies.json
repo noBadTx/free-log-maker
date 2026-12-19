@@ -1,25 +1,25 @@
 {
-  "title": "Free Log Maker Cookie Policy",
-  "description": "See how browser storage keeps a local shift draft and what to do before clearing site data.",
+  "title": "Cookie Policy — Free Log Maker",
+  "description": "Cookie Policy for Free Log Maker: data practices, commitments, and how to reach the operator.",
   "h1": "Cookie Policy",
-  "heroText": "Browser site data can include more than cookies. In the shift log editor, local browser storage keeps your draft in the browser where you created it.",
+  "heroText": "This page states the cookie policy for Free Log Maker. Practices change only after this page is updated.",
   "ctas": [],
   "sections": [
     {
-      "id": "clearing-site-data",
-      "title": "Before clearing site data",
-      "body": "Export any draft you need from the [shift handover editor](/). Clearing site data can remove the editable draft, but it does not delete files you already downloaded."
+      "id": "cookies",
+      "title": "Cookies",
+      "body": "This site uses no non-essential cookies, so no consent banner is required. If analytics or advertising cookies are ever introduced, this policy will be updated first and consent collected as described. To learn which pages help visitors, the live site counts page views and clicks in aggregate. These counts use no cookies, no visitor or session identifier and no storage on your device; individual counts are not linked to each other or to you, and browsers that send Do Not Track or Global Privacy Control are not counted."
     },
     {
-      "id": "privacy-questions",
-      "title": "Storage questions",
-      "body": "This is an independent site run by its owner. For questions beyond browser storage, read the [privacy policy](/privacy/) or use the [contact form](/contact/)."
+      "id": "non-affiliation",
+      "title": "Non-Affiliation",
+      "body": "This site is an independent, unofficial reference and is not affiliated with, sponsored by, or endorsed by any product or trademark holder it describes. All trademarks belong to their respective owners."
     }
   ],
   "schema": {
     "@context": "https://schema.org",
     "@type": "WebPage",
     "name": "Cookie Policy",
-    "url": "https://site.example/cookies/"
+    "dateModified": "2026-12-19"
   }
 }
