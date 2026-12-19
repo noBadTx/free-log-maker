@@ -1,0 +1,16 @@
+{
+  "name": "Free Log Maker",
+  "short_name": "Free Log Maker",
+  "description": "Record shift status and open items, review each row together, and print or download a copy you can read offline. No account needed.",
+  "start_url": "/",
+  "display": "browser",
+  "background_color": "#83d9ed",
+  "theme_color": "#83d9ed",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "type": "image/svg+xml",
+      "sizes": "any"
+    }
+  ]
+}

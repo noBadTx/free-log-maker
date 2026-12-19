@@ -1,0 +1,25 @@
+{
+  "title": "Free Log Maker Cookie Policy",
+  "description": "See how browser storage keeps a local shift draft and what to do before clearing site data.",
+  "h1": "Cookie Policy",
+  "heroText": "Browser site data can include more than cookies. In the shift log editor, local browser storage keeps your draft in the browser where you created it.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "clearing-site-data",
+      "title": "Before clearing site data",
+      "body": "Export any draft you need from the [shift handover editor](/). Clearing site data can remove the editable draft, but it does not delete files you already downloaded."
+    },
+    {
+      "id": "privacy-questions",
+      "title": "Storage questions",
+      "body": "This is an independent site run by its owner. For questions beyond browser storage, read the [privacy policy](/privacy/) or use the [contact form](/contact/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Cookie Policy",
+    "url": "https://site.example/cookies/"
+  }
+}

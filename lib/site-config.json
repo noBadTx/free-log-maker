@@ -1,0 +1,743 @@
+{
+  "title": "Free Log Maker: Shift Handover Log",
+  "description": "Record shift status and open items, review each row together, and print or download a copy you can read offline. No account needed.",
+  "brandName": "Free Log Maker",
+  "domain": "free-log-maker.shipsite-preview.dev",
+  "language": "en",
+  "locales": [],
+  "routes": [
+  {
+    "path": "/",
+    "contentKey": "home",
+    "title": "Free Log Maker: Shift Handover Log",
+    "description": "Use Free Log Maker to record shift status, assign follow-up work and leave a printable handover log. No account needed for the free editor.",
+    "index": true,
+    "canonical": "/",
+    "navLabel": "Handover Log",
+    "role": "home",
+    "routeArchetype": "home_tool",
+    "indexPolicy": "index",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "empty",
+      "selected_or_uploaded",
+      "processing",
+      "success",
+      "validation_error",
+      "runtime_error",
+      "reset"
+    ],
+    "requiredActions": [
+      "select_or_upload",
+      "preview_source",
+      "start_or_confirm_processing",
+      "preview_result",
+      "download",
+      "replace_or_reset"
+    ],
+    "copyContractRef": "copy:41ee923186f2e606cbeb44a3a22964c8e1de901a7d4d1ff6ccffa786dda510ee",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/about/",
+    "contentKey": "about",
+    "title": "Free Log Maker: About",
+    "description": "See who the handover editor is for, how it turns shift entries into a record and where its role ends.",
+    "index": false,
+    "canonical": "/about/",
+    "navLabel": "About",
+    "role": "about",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:54e2913a936ada7a4301932f2b6504657636c1d6ec92d588546cc38317eb3280",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/contact/",
+    "contentKey": "contact",
+    "title": "Free Log Maker: Contact",
+    "description": "Send a message about your handover record, a feature suggestion, billing or a privacy request.",
+    "index": false,
+    "canonical": "/contact/",
+    "navLabel": "Contact",
+    "role": "contact",
+    "routeArchetype": "article_guide",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_context",
+      "follow_contextual_cta"
+    ],
+    "copyContractRef": "copy:9996c827e62bd1c2d607e5503abec54fe7ae0f2b8b5a54b975f3ccc70434daa1",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/privacy/",
+    "contentKey": "privacy",
+    "title": "Free Log Maker: Privacy",
+    "description": "Read how the site handles local drafts, exports, usage counts, account details, payments and privacy requests.",
+    "index": false,
+    "canonical": "/privacy/",
+    "navLabel": "Privacy",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:ef5bffe9a12d6d58359096ad68796c5818cd6f46e06aae54cb52496c368d0f03",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/terms/",
+    "contentKey": "terms",
+    "title": "Free Log Maker Terms of Use",
+    "description": "Read the terms for preparing, checking, and sharing shift handover records with Free Log Maker.",
+    "index": false,
+    "canonical": "/terms/",
+    "navLabel": "Terms of Use",
+    "role": "legal",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:1090fafaddf84cc07e138a697f7cf24a14286b208a0d78434123f728a41bb17b",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/pricing/",
+    "contentKey": "pricing",
+    "title": "Free Log Maker Pricing",
+    "description": "Compare plans for individual shift records, a shared crew workspace, or handovers across several workspaces.",
+    "index": false,
+    "canonical": "/pricing/",
+    "navLabel": "Free Log Maker Pricing",
+    "routeArchetype": "pricing",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": "route:/pricing/",
+    "coverageMode": "direct_screen",
+    "representativeScreenId": null,
+    "designIrHash": "03780027e5d441c32ee585881e0b45c6996a24c0b595db375ef4de475a496fab",
+    "requiredStates": [
+      "plans_ready",
+      "checkout_unavailable_or_removed"
+    ],
+    "requiredActions": [
+      "inspect_plan_limits",
+      "select_plan_or_contact"
+    ],
+    "copyContractRef": "copy:5acd9727a542e6be2473951af58ef94d1816076a68eda64098246ae6156bdc80",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/cookies/",
+    "contentKey": "cookies",
+    "title": "Free Log Maker Cookie Policy",
+    "description": "See how browser storage keeps a local shift draft and what to do before clearing site data.",
+    "index": false,
+    "canonical": "/cookies/",
+    "navLabel": "Free Log Maker Cookie Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:c8b83553117e103dfe217c740227dcd291e3be61db45eb1981ade13610306076",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  },
+  {
+    "path": "/refund/",
+    "contentKey": "refund",
+    "title": "Free Log Maker Refund Policy",
+    "description": "Find out how to request a refund for a subscription charge and what details to include.",
+    "index": false,
+    "canonical": "/refund/",
+    "navLabel": "Free Log Maker Refund Policy",
+    "routeArchetype": "legal",
+    "indexPolicy": "noindex",
+    "routeCompositionRequired": true,
+    "compositionIdOrTemplateFamily": null,
+    "coverageMode": "inherited_template",
+    "representativeScreenId": null,
+    "designIrHash": null,
+    "requiredStates": [
+      "ready"
+    ],
+    "requiredActions": [
+      "navigate_document",
+      "return_to_product"
+    ],
+    "copyContractRef": "copy:f20ff8826cbcfb5891140045045de78793c97b5fc02bfed5923315e86977491f",
+    "verdict": "not_applicable",
+    "publicExposure": true,
+    "lastModified": "2026-12-19"
+  }
+],
+  "nav": [
+  {
+    "label": "Handover Log",
+    "href": "/"
+  },
+  {
+    "label": "Pricing",
+    "href": "/pricing/"
+  }
+],
+  "navGroups": [],
+  "navMore": [],
+  "design": {
+  "background": "#83d9ed",
+  "surface": "#ffffff",
+  "text": "#082d40",
+  "accent": "#005779",
+  "font": "system-ui, sans-serif"
+},
+  "visual": {
+  "surfaceTreatment": "",
+  "dataDisplay": "",
+  "iconLanguage": "",
+  "sectionSequence": [],
+  "density": "comfortable",
+  "motion": "responsive",
+  "motionMotifs": [],
+  "typeScale": 1.3,
+  "headingWeight": 700,
+  "headingCase": "none",
+  "contentMeasure": 80,
+  "maxWidth": 1200,
+  "colors": {
+    "background": "#83d9ed",
+    "surface": "#ffffff",
+    "text": "#082d40",
+    "accent": "#005779",
+    "secondary": "#d9f4fb",
+    "gradient": {
+      "angle": 165,
+      "from": "#73c9df",
+      "to": "#5cb2ca"
+    },
+    "font": "'Public Sans', sans-serif",
+    "headingFont": "'Barlow Semi Condensed', sans-serif"
+  },
+  "variantDefaults": {
+    "tool": ""
+  },
+  "aestheticDirection": "",
+  "customDialect": {
+    "space": {
+      "related": 0.8,
+      "group": 0.9,
+      "section": 1
+    },
+    "headingTracking": "-0.02em",
+    "textureOpacity": 0
+  },
+  "firstScreenBrief": "",
+  "brandVoice": {
+    "headline": "What still needs handing over?",
+    "lede": "Give the next lead a checked record of equipment and unfinished work."
+  },
+  "signatureObject": "",
+  "subjectInventory": []
+},
+  "composition": {
+  "root": {
+    "type": "shell",
+    "children": [
+      {
+        "type": "nav"
+      },
+      {
+        "type": "group",
+        "variant": "交班复写双联",
+        "children": [
+          {
+            "type": "hero"
+          },
+          {
+            "type": "tool",
+            "variant": "核对逐行复写",
+            "source": "editor",
+            "capability": "handover"
+          }
+        ]
+      },
+      {
+        "type": "group",
+        "children": [
+          {
+            "type": "prose",
+            "source": "record-fields"
+          },
+          {
+            "type": "steps",
+            "source": "review-together"
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "source": "print-save-and-share"
+      },
+      {
+        "type": "row",
+        "children": [
+          {
+            "type": "steps",
+            "source": "next-shift",
+            "span": 7
+          },
+          {
+            "type": "media",
+            "source": "next-shift",
+            "span": 5
+          }
+        ]
+      },
+      {
+        "type": "prose",
+        "source": "drafts"
+      },
+      {
+        "type": "prose",
+        "source": "operator"
+      },
+      {
+        "type": "actions",
+        "source": "start"
+      },
+      {
+        "type": "footer"
+      }
+    ]
+  }
+},
+  "routeCompositions": {
+  "/pricing/": {
+    "root": {
+      "type": "shell",
+      "children": [
+        {
+          "type": "nav"
+        },
+        {
+          "type": "group",
+          "variant": "交班复写双联",
+          "children": [
+            {
+              "type": "hero"
+            },
+            {
+              "type": "tool",
+              "variant": "核对逐行复写",
+              "source": "editor",
+              "capability": "handover"
+            }
+          ]
+        },
+        {
+          "type": "group",
+          "children": [
+            {
+              "type": "prose",
+              "source": "record-fields"
+            },
+            {
+              "type": "steps",
+              "source": "review-together"
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "print-save-and-share"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "steps",
+              "source": "next-shift",
+              "span": 7
+            },
+            {
+              "type": "media",
+              "source": "next-shift",
+              "span": 5
+            }
+          ]
+        },
+        {
+          "type": "prose",
+          "source": "drafts"
+        },
+        {
+          "type": "prose",
+          "source": "operator"
+        },
+        {
+          "type": "actions",
+          "source": "start"
+        },
+        {
+          "type": "footer"
+        }
+      ]
+    }
+  }
+},
+  "capabilities": [],
+  "toolSpecs": [
+  {
+    "id": "handover",
+    "title": "Handover Log",
+    "jtbd": "Turn shift details, status rows, assigned open items and review marks into a live preview, a printable log, offline HTML and CSV, with local drafts and optional carry-forward of only unfinished items.",
+    "inputs": [
+      {
+        "id": "area",
+        "kind": "text",
+        "label": "Work area"
+      },
+      {
+        "id": "date",
+        "kind": "text",
+        "label": "Date"
+      },
+      {
+        "id": "shift",
+        "kind": "text",
+        "label": "Shift"
+      },
+      {
+        "id": "outgoing",
+        "kind": "text",
+        "label": "Outgoing lead"
+      },
+      {
+        "id": "incoming",
+        "kind": "text",
+        "label": "Incoming lead"
+      },
+      {
+        "id": "title",
+        "kind": "text",
+        "label": "Log title"
+      },
+      {
+        "id": "time",
+        "kind": "text",
+        "label": "Confirmation time"
+      },
+      {
+        "id": "notes",
+        "kind": "text",
+        "label": "Handover notes"
+      },
+      {
+        "id": "object",
+        "kind": "text",
+        "label": "Object"
+      },
+      {
+        "id": "status",
+        "kind": "text",
+        "label": "Status"
+      },
+      {
+        "id": "note",
+        "kind": "text",
+        "label": "Note"
+      },
+      {
+        "id": "item",
+        "kind": "text",
+        "label": "Task"
+      },
+      {
+        "id": "owner",
+        "kind": "text",
+        "label": "Owner"
+      },
+      {
+        "id": "next",
+        "kind": "text",
+        "label": "Next action"
+      },
+      {
+        "id": "progress",
+        "kind": "select",
+        "label": "Progress",
+        "options": [
+          {
+            "value": "open",
+            "label": "Open"
+          },
+          {
+            "value": "progress",
+            "label": "In progress"
+          },
+          {
+            "value": "done",
+            "label": "Done"
+          }
+        ]
+      }
+    ],
+    "output": {
+      "label": "Live preview",
+      "description": "Ordered shift details, status and task rows with Reviewed checkboxes reflected as Reviewed or Not reviewed, unset progress as Not selected; matching print, standalone HTML and CSV."
+    },
+    "acceptance": [
+      {
+        "id": "desk",
+        "given": {
+          "area": "West returns desk",
+          "shift": "Early"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "West returns desk"
+          }
+        ],
+        "actions": [
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "Early"
+          }
+        ]
+      },
+      {
+        "id": "pickup",
+        "given": {
+          "area": "Dock"
+        },
+        "expect": [
+          {
+            "kind": "contains",
+            "value": "Carrier pickup"
+          },
+          {
+            "kind": "contains",
+            "value": "Morgan"
+          }
+        ],
+        "actions": [
+          {
+            "do": "click",
+            "target": "Open items"
+          },
+          {
+            "do": "type",
+            "target": "#item",
+            "text": "Carrier pickup"
+          },
+          {
+            "do": "type",
+            "target": "#owner",
+            "text": "Morgan"
+          },
+          {
+            "do": "click",
+            "target": "#task-review"
+          },
+          {
+            "do": "assert-text",
+            "target": "[data-tool-output]",
+            "contains": "Reviewed"
+          }
+        ]
+      }
+    ],
+    "execution": "client",
+    "privacy": "in-browser",
+    "privacyNote": "Free records stay in your browser."
+  }
+],
+  "runtimeRequirements": {"requiresCapability":true,"requiredCapabilityOperations":[],"toolPromises":["Turn shift details, status rows, assigned open items and review marks into a live preview, a printable log, offline HTML and CSV, with local drafts and optional carry-forward of only unfinished items."],"requiresAuth":true,"requiresBilling":false},
+  "publicSalesAllowed": false,
+  "freeFirstLaunch": {"reason":"no_domain","deferred":["own_domain","google_sign_in","payment_platform"]},
+  "runtimePrivacy": {"analytics":"aggregate","requiresConsent":false},
+  "demandSelectionHash": "8f1875273aba7fd490a87df65bcf6edaec681018a13526fdf575f9a0ba7e5e3c",
+  "assetPlan": [
+  {
+    "path": "/images/entities/shared-logs-per-month.svg",
+    "subject": "Shared logs per month",
+    "purpose": "",
+    "alt": "Shared logs per month",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Shared logs per month",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/workspaces.svg",
+    "subject": "Workspaces",
+    "purpose": "",
+    "alt": "Workspaces",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Workspaces",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  },
+  {
+    "path": "/images/entities/members.svg",
+    "subject": "Members",
+    "purpose": "",
+    "alt": "Members",
+    "source": "ai-generated-original",
+    "sourcePage": null,
+    "license": "ai-generated-original",
+    "attribution": "",
+    "kind": "decorative",
+    "role": "entity-icon",
+    "route": null,
+    "sectionId": null,
+    "recordKey": "Members",
+    "generatedSvg": null,
+    "generationPrompt": null,
+    "fallbackQuery": null
+  }
+],
+  "recipeCss": ":root{--background:#83d9ed;--surface:#ffffff;--surface-alt:#d9f4fb;--text:#082d40;--accent:#005779;--on-accent:#ffffff;--line:#517482;--radius:10px}body{background:var(--background);color:var(--text);font-family:'Public Sans',sans-serif}h1,h2,h3{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700}p{line-height:1.55}.ss-tool{background:white;border-radius:var(--radius)}input,select,textarea{background:white;color:var(--text);border:1px solid var(--line);border-radius:5px;accent-color:var(--accent)}select{appearance:none}button,summary,a{color:var(--text);text-decoration:underline;cursor:pointer}button{background:transparent;border:none;font-weight:600}.ss-primary{background:var(--accent);color:white;border-radius:6px;text-decoration:none}:is(input,textarea,select,summary,a,button):hover{outline:2px solid var(--accent)}.ss-primary:hover{background:#003e59}button:active,.ss-primary:active{background:#082d40;color:white}:focus-visible{outline:3px solid #005779;outline-offset:3px}:disabled,[aria-disabled=true]{background:#d9f4fb;color:#415a65}[data-tool-output]{background:var(--surface-alt);animation:copyin .12s ease-out}@keyframes copyin{from{opacity:0;transform:translateY(3px)}}@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}",
+  "qualityContractVersion": "site-factory-v2.1@2.1.0",
+  "runtimeCapabilityTruth": {
+  "executableCapabilityIds": [
+    "handover"
+  ],
+  "authE2E": false,
+  "billingE2E": false,
+  "backendMode": "WORKER_REQUIRED"
+},
+  "fontLinks": ["https://fonts.googleapis.com/css2?family=Public+Sans:wght@400;700&display=swap","https://fonts.googleapis.com/css2?family=Barlow+Semi+Condensed:wght@400;700&display=swap"],
+  "ogImage": null,
+  "brandLogo": "/brand/logo.svg",
+  "footerGroups": [
+  {
+    "title": "Product",
+    "links": [
+      {
+        "label": "Handover Log",
+        "href": "/"
+      },
+      {
+        "label": "Pricing",
+        "href": "/pricing/"
+      },
+      {
+        "label": "About",
+        "href": "/about/"
+      },
+      {
+        "label": "Contact",
+        "href": "/contact/"
+      }
+    ]
+  },
+  {
+    "title": "Policies",
+    "links": [
+      {
+        "label": "Privacy",
+        "href": "/privacy/"
+      },
+      {
+        "label": "Terms",
+        "href": "/terms/"
+      },
+      {
+        "label": "Cookies",
+        "href": "/cookies/"
+      },
+      {
+        "label": "Refund",
+        "href": "/refund/"
+      }
+    ]
+  }
+],
+  "footerNote": "Independent of the organizations cited in the handover guidance."
+}

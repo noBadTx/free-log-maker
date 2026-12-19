@@ -1,0 +1,69 @@
+{
+  "title": "Free Log Maker: Privacy",
+  "description": "Read how the site handles local drafts, exports, usage counts, account details, payments and privacy requests.",
+  "h1": "Free Log Maker Privacy Policy",
+  "heroText": "This policy covers the handover editor, support messages and paid account services. This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "free-records",
+      "title": "Drafts and exported copies",
+      "body": "The free editor processes what you enter in your browser and does not upload your record. Local drafts use browser storage; downloads go to the location you choose or to your device’s default download folder.",
+      "items": [
+        {
+          "title": "Remove a local draft",
+          "body": "Clear this site’s data in your browser settings. Do this only after keeping any record you need, since clearing browser storage can remove the draft."
+        },
+        {
+          "title": "Manage copies you share",
+          "body": "Delete exported files separately from the places you saved them. Clearing browser data does not delete printed copies or files someone else received."
+        }
+      ]
+    },
+    {
+      "id": "usage",
+      "title": "Usage and cookies",
+      "body": "The site counts activity such as editor starts and exports in aggregate, without including the content of your log. It does not use advertising or tracking cookies.",
+      "items": [
+        {
+          "title": "Essential cookies",
+          "body": "See the [cookie policy](/cookies/) for browser storage and cookies used for sign-in and checkout."
+        }
+      ]
+    },
+    {
+      "id": "paid-data",
+      "title": "Accounts and payments",
+      "body": "For paid services, the sign-in provider processes your email for account access, purchases, receipts and notices. Account email is kept while your account is open and deleted on request after closure.",
+      "items": [
+        {
+          "title": "Shared archives",
+          "body": "If you save a record to a paid workspace, it is stored online so authorized members can access it."
+        },
+        {
+          "title": "Hosted checkout",
+          "body": "The payment provider holds your card details and uses them to take payment. The site does not hold your card details."
+        }
+      ]
+    },
+    {
+      "id": "rights",
+      "title": "Questions and data rights",
+      "body": "The owner keeps what you send through the [contact form](/contact/) to handle your message. Use the same form to request access, correction or deletion of personal data the site holds, or to ask how it is used."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Free Log Maker Privacy Policy",
+        "url": "https://site.example/privacy/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Free Log Maker"
+        }
+      }
+    ]
+  }
+}

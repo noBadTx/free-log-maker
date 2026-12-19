@@ -1,0 +1,30 @@
+{
+  "title": "Free Log Maker Refund Policy",
+  "description": "Find out how to request a refund for a subscription charge and what details to include.",
+  "h1": "Refund Policy",
+  "heroText": "If you were charged for a paid plan and want the charge reviewed, send a request through the [billing contact form](/contact/). This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "request-details",
+      "title": "Identify the charge",
+      "body": "Include the plan name, charge date, charged amount, receipt reference if available, and the reason for your request. Do not send a full card number or attach a shift log."
+    },
+    {
+      "id": "refund-and-renewal",
+      "title": "Check your next renewal",
+      "body": "A refund request does not cancel future renewals. See [pricing and billing questions](/pricing/) if you also need to stop your subscription."
+    },
+    {
+      "id": "refund-rights",
+      "title": "Your refund rights",
+      "body": "If a paid feature you bought cannot be delivered, the payment for it will be refunded. This policy does not limit any refund rights you have by law."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Refund Policy",
+    "url": "https://site.example/refund/"
+  }
+}

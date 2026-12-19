@@ -1,0 +1,140 @@
+{
+  "title": "Free Log Maker: Shift Handover Log",
+  "description": "Use Free Log Maker to record shift status, assign follow-up work and leave a printable handover log. No account needed for the free editor.",
+  "h1": "Free Log Maker: Shift Handover Log",
+  "heroText": "Use Free Log Maker to give the incoming shift a record they can work from when the outgoing shift leaves. Make a personal shift handover log at no cost and without an account.",
+  "ctas": [
+    {
+      "label": "Make a handover log",
+      "href": "/#editor",
+      "primary": true
+    }
+  ],
+  "sections": [
+    {
+      "id": "editor",
+      "title": "Your handover log",
+      "body": "Use the live preview to see how your entries read as a single record. For a common place to find past shifts, see the [team archive plans](/pricing/)."
+    },
+    {
+      "id": "record-fields",
+      "title": "What to record",
+      "body": "Write for the person taking over, not for someone who watched the whole shift. This example uses a fictional returns desk.",
+      "items": [
+        {
+          "title": "Identify the shift",
+          "body": "Put the date, shift, work area and both leads’ names at the top. Use the name staff actually use, such as ‘West returns desk,’ rather than a department name that covers several desks."
+        },
+        {
+          "title": "Describe equipment status",
+          "body": "Give each object its own status and note. For example: ‘Label printer 2: offline. Labels sent to the front desk since 14:10.’ Name the individual unit so the reader can distinguish it from another printer."
+        },
+        {
+          "title": "Assign open items",
+          "body": "Name the task owner and write a next action they can start. For ‘Three returns awaiting pickup,’ assign Morgan to check the carrier list at 16:00. Mark progress as Open, In progress or Done."
+        },
+        {
+          "title": "Use notes for context",
+          "body": "Record a change that affects several entries once in the handover notes. If a supplier moved its pickup window, explain which date the new timing starts rather than copying it onto every row."
+        },
+        {
+          "title": "Leave unknowns visible",
+          "body": "If you don’t know how far a task has progressed, leave progress unset. The record shows that it hasn’t been selected, so nobody has to guess what a blank means."
+        }
+      ]
+    },
+    {
+      "id": "review-together",
+      "title": "Review the log together",
+      "body": "The [UK Health and Safety Executive’s handover guidance](https://www.hse.gov.uk/humanfactors/topics/shift-handover.htm) separates preparation, information exchange and the incoming team’s cross-check (read December 19, 2026). Use the record to support that conversation, not replace it.",
+      "steps": [
+        {
+          "title": "Talk through the exceptions",
+          "body": "Start with what changed. In the returns desk example, ask where the queued labels went and whether any still need printing before the next pickup."
+        },
+        {
+          "title": "Mark the rows you checked",
+          "body": "Use the two sets of row marks as a review checklist: one for status and one for follow-up work. Leave a row unmarked if you still need to confirm something about it."
+        },
+        {
+          "title": "Recheck edited rows",
+          "body": "If a detail changes after a row is reviewed, its review mark clears. Check the revised detail with the next lead before marking it again."
+        },
+        {
+          "title": "Note when you spoke",
+          "body": "Enter the confirmation time if it helps place the handover in context. Review marks are entered by the people using the log; they are not digital signatures."
+        }
+      ]
+    },
+    {
+      "id": "print-save-and-share",
+      "title": "Give the next shift a copy",
+      "body": "Use print preview to check page breaks and long notes before handing the record over. An export captures the log as it stands then; later edits do not change a copy someone already received.",
+      "items": [
+        {
+          "title": "Print or save as PDF",
+          "body": "Choose a printer or a PDF destination if your device offers one. The [browser printing documentation](https://developer.mozilla.org/en-US/docs/Web/API/Window/print) describes the dialog that opens (read December 19, 2026). Closing it doesn’t confirm that you saved a copy."
+        },
+        {
+          "title": "Download HTML for offline reading",
+          "body": "Open the file in a browser without a connection. Send the file itself rather than the editor’s address so the next lead can read the record on another device."
+        },
+        {
+          "title": "Use CSV for a spreadsheet",
+          "body": "Choose CSV to work with the entries in a spreadsheet. Check the opened file before sending it, especially if your spreadsheet reformats dates or numbers."
+        },
+        {
+          "title": "Check the delivered copy",
+          "body": "Confirm both kinds of rows and their review marks are there. If the last page is cut off or a file won’t open, [tell us what happened](/contact/) without including staff or site details."
+        }
+      ]
+    },
+    {
+      "id": "next-shift",
+      "title": "Start the next shift",
+      "body": "Save the previous record before replacing it. Carry forward only unfinished items so completed work stays with the shift that closed it.",
+      "steps": [
+        {
+          "title": "Set up the new record",
+          "body": "The title and area stay in place. Add the new shift details and record the current conditions instead of assuming yesterday’s status still applies."
+        },
+        {
+          "title": "Check work that moved forward",
+          "body": "Review marks don’t carry over. Confirm who has each pending task now, especially when the named person is leaving or a delivery window has changed."
+        }
+      ]
+    },
+    {
+      "id": "drafts",
+      "title": "Keep the draft in reach",
+      "body": "A draft stays in this browser, not in a shared account. If you switch devices or use a shared workstation, read [how drafts and downloads are stored](/privacy/) and [how the editor works](/about/) before relying on the draft."
+    },
+    {
+      "id": "operator",
+      "title": "Who runs the site",
+      "body": "This is an independent site run by its owner."
+    },
+    {
+      "id": "start",
+      "title": "Ready for handover?",
+      "body": "Start with the shift you’re handing over."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "SoftwareApplication",
+        "name": "Free Log Maker",
+        "url": "https://site.example/",
+        "applicationCategory": "BusinessApplication",
+        "operatingSystem": "Web browser",
+        "offers": {
+          "@type": "Offer",
+          "price": 0,
+          "priceCurrency": "USD"
+        }
+      }
+    ]
+  }
+}

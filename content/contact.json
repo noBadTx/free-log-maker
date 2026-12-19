@@ -1,0 +1,56 @@
+{
+  "title": "Free Log Maker: Contact",
+  "description": "Send a message about your handover record, a feature suggestion, billing or a privacy request.",
+  "h1": "Contact Free Log Maker",
+  "heroText": "Use the form on this page to send a message to the site owner. Leave a reply address if you want a response. There is no fixed response time.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "message-details",
+      "title": "What to include",
+      "body": "Use made-up entries to illustrate an issue rather than sending a real shift log.",
+      "items": [
+        {
+          "title": "Editor or export problem",
+          "body": "Name your browser and device, the entries that reproduce the problem, what you expected and what happened. For an export, say which format you chose."
+        },
+        {
+          "title": "Feature suggestion",
+          "body": "Describe the handover step you couldn’t finish and what you did instead."
+        },
+        {
+          "title": "Billing question",
+          "body": "Include the order reference and the email used at checkout. Do not include card details."
+        },
+        {
+          "title": "Privacy request",
+          "body": "Say what data your request covers and what you want done with it. See the [privacy policy](/privacy/) for the kinds of data the site uses."
+        }
+      ]
+    },
+    {
+      "id": "support-boundary",
+      "title": "What support cannot do",
+      "body": "Support cannot settle shift assignments or interpret workplace procedures. For those questions, speak to your workplace lead; for tool questions, you can also check [how the handover editor works](/about/)."
+    },
+    {
+      "id": "operator",
+      "title": "Site operator",
+      "body": "This is an independent site run by its owner."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "headline": "Contact Free Log Maker",
+        "url": "https://site.example/contact/",
+        "publisher": {
+          "@type": "Organization",
+          "name": "Free Log Maker"
+        }
+      }
+    ]
+  }
+}

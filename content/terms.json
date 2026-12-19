@@ -1,0 +1,34 @@
+{
+  "title": "Free Log Maker Terms of Use",
+  "description": "Read the terms for preparing, checking, and sharing shift handover records with Free Log Maker.",
+  "h1": "Terms of Use",
+  "heroText": "These terms apply when you use the [shift handover log](/). This is an independent site run by its owner.",
+  "ctas": [],
+  "sections": [
+    {
+      "id": "your-records",
+      "title": "Check before handover",
+      "body": "The outgoing shift is responsible for checking the equipment status and confirming each task owner. A review checklist in the log does not replace your workplace’s sign-off procedure."
+    },
+    {
+      "id": "permitted-use",
+      "title": "Share with permission",
+      "body": "Use only information you are authorized to record and share. Follow your workplace rules for storing, distributing, and retaining any copies."
+    },
+    {
+      "id": "paid-service",
+      "title": "Paid plans",
+      "body": "See [plan prices and billing intervals](/pricing/) before subscribing. For billing disputes, see the [refund policy](/refund/)."
+    }
+  ],
+  "schema": {
+    "@context": "https://schema.org",
+    "@type": "Article",
+    "headline": "Terms of Use",
+    "url": "https://site.example/terms/",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Free Log Maker"
+    }
+  }
+}
