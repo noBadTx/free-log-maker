@@ -88,7 +88,7 @@ export function Editor({t}:{t:Words}){
  return <div data-capability="handover" data-operation="handover" data-state={ready?'ready':'idle'}><ToolFrame label={t.edit} id="handover" optionsLabel={t.options} options={options} input={<>
  <h2 className="text-heading">{t.edit}</h2><Fields columns={3}>{field('area')}{field('date','date')}{field('shift')}</Fields>
  {groups.map(editor)}
- <PrimaryAction aria-disabled={!ready} onClick={()=>exportLog('print')}>{ready?t.print:t.enter}</PrimaryAction>
+ {ready?<PrimaryAction onClick={()=>exportLog('print')}>{t.print}</PrimaryAction>:<p>{t.enter}</p>}
  {error&&<p role="alert">{error}</p>}
  {ready&&<div className="ss-cluster exports"><button onClick={()=>exportLog('html')}>{t.html}</button><button onClick={()=>exportLog('csv')}>{t.csv}</button><a className="jump" href="#copy">{t.preview}</a></div>}
  {problem&&<aside role="alert">{t[problem]} <button onClick={()=>{if(problem==='failed'){store(d)}else if(action==='overwrite')proceed();else act('overwrite')}}>{problem==='failed'?t.retry:action==='overwrite'?t.replace:t.overwrite}</button>{action==='overwrite'&&<button onClick={()=>act('')}>{t.cancel}</button>}</aside>}
