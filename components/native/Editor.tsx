@@ -90,7 +90,7 @@ export function Editor({t}:{t:Words}){
  {groups.map(editor)}
  {ready?<PrimaryAction onClick={()=>exportLog('print')}>{t.print}</PrimaryAction>:<PrimaryAction onClick={()=>document.getElementById("area")?.focus()}>{t.enter}</PrimaryAction>}
  {error&&<p role="alert">{error}</p>}
- {ready&&<div className="ss-cluster exports"><button onClick={()=>exportLog('html')}>{t.html}</button><button onClick={()=>exportLog('csv')}>{t.csv}</button><a className="jump" href="#copy">{t.preview}</a></div>}
+ {ready&&<div className="ss-cluster exports"><button data-shipsite-export="html" onClick={()=>exportLog('html')}>{t.html}</button><button data-shipsite-export="csv" onClick={()=>exportLog('csv')}>{t.csv}</button><a className="jump" href="#copy">{t.preview}</a></div>}
  {problem&&<aside role="alert">{t[problem]} <button onClick={()=>{if(problem==='failed'){store(d)}else if(action==='overwrite')proceed();else act('overwrite')}}>{problem==='failed'?t.retry:action==='overwrite'?t.replace:t.overwrite}</button>{action==='overwrite'&&<button onClick={()=>act('')}>{t.cancel}</button>}</aside>}
  </>} result={ready?<><Sheet d={d} t={t}/><a className="jump" href="#area">{t.back}</a></>:null}/></div>
 }

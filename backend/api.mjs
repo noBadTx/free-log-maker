@@ -46,7 +46,7 @@ export async function api(request,env){
       if(typeof name!=='string'||!(/^[a-z][a-z0-9_]{1,39}$/).test(name)||['purchase','refund','checkout_started'].includes(name)||typeof path!=='string'||!/^\/(?:[a-z-]+\/)?$/.test(path))return error('invalid_event',400);
       const safe={};
       for(const [k,v] of Object.entries(props||{})){
-        if(!/^(probe|retry|tool|capability|operation|reason|error|format|duration|duration_ms|where|plan|offer|moment|variant|experiment|utm_source|utm_medium|utm_campaign|utm_content|source|placement|result|state|code|product|tier)$/.test(k))continue;
+        if(!/^(entrance|probe|retry|tool|capability|operation|reason|error|format|duration|duration_ms|where|plan|offer|moment|variant|experiment|utm_source|utm_medium|utm_campaign|utm_content|source|placement|result|state|code|product|tier)$/.test(k))continue;
         if(typeof v==='boolean'||typeof v==='number'||(typeof v==='string'&&/^[\w./: -]{1,80}$/.test(v)))safe[k]=v;
       }
       if(headers.get('x-shipsite-probe')==='1'||headers.has('x-shipsite-qa-visit'))safe.probe=1;
