@@ -70,7 +70,7 @@
       "copyContractRef": "copy:54e2913a936ada7a4301932f2b6504657636c1d6ec92d588546cc38317eb3280",
       "verdict": "not_applicable",
       "publicExposure": true,
-      "lastModified": "2026-12-19"
+      "lastModified": "2026-12-20"
     },
     {
       "path": "/contact/",
@@ -761,6 +761,7 @@
       "payment_platform"
     ]
   },
+  "attribution": false,
   "analyticsTags": {
     "ga4": "G-FHCNWKBD8P"
   }
