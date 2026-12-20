@@ -79,6 +79,7 @@ export function Editor({t}:{t:Words}){
  <div className="ss-cluster"><button type="button" onClick={add}>{tasks?t.addTask:t.addStatus}</button>{undo?.g===g&&<button type="button" onClick={()=>{const rows=[...d[g]];rows.splice(undo.i,undo.sole&&!populated(rows[0],g)?1:0,undo.r);update({[g]:rows});remember(null)}}>{t.undo}</button>}</div></details>
  }
  const options=<>
+ {field('date','date')}
  {!ready&&!problem&&JSON.stringify(d)===JSON.stringify(blank())&&<div className="ss-cluster"><button type="button" data-shipsite-example="handover" onClick={example}>{t.example}</button><small data-shipsite-example-credit="handover">{t.exampleCredit}</small></div>}
  <details><summary>{t.leads}</summary><Fields columns={2}>{field('outgoing')}{field('incoming')}</Fields></details>
  <Fields columns={2}>{field('title')}{field('time','time')}</Fields>{field('notes')}
@@ -86,7 +87,7 @@ export function Editor({t}:{t:Words}){
  <p>{t.local}</p><div className="ss-cluster"><button onClick={()=>{act('');if(store(d))say(t.saved)}}>{t.save}</button><button onClick={()=>act('load')}>{t.load}</button>{ready&&<button onClick={()=>act('start')}>{t.start}</button>}<button onClick={()=>act('clear')}>{t.clear}</button></div>
  {action&&action!=='overwrite'&&<div className="confirm"><p>{action==='start'?t.retain:action==='clear'?t.confirmClear:t.confirmLoad}</p>{action==='start'&&<label><input type="checkbox" checked={kept} onChange={e=>confirm(e.target.checked)}/> {t.copied}</label>}<div className="ss-cluster"><button disabled={action==='start'&&!kept} onClick={proceed}>{action==='clear'?t.clear:t.replace}</button><button onClick={()=>act('')}>{t.cancel}</button></div></div>}<p role="status">{message}</p></>
  return <div data-capability="handover" data-operation="handover" data-state={ready?'ready':'idle'}><ToolFrame label={t.edit} id="handover" optionsLabel={t.options} options={options} input={<>
- <h2 className="text-heading">{t.edit}</h2><Fields columns={3}>{field('area')}{field('date','date')}{field('shift')}</Fields>
+ <h2 className="text-heading">{t.edit}</h2><Fields columns={2}>{field('area')}{field('shift')}</Fields>
  {groups.map(editor)}
  {ready?<PrimaryAction onClick={()=>exportLog('print')}>{t.print}</PrimaryAction>:<PrimaryAction onClick={()=>document.getElementById("area")?.focus()}>{t.enter}</PrimaryAction>}
  {error&&<p role="alert">{error}</p>}
