@@ -753,6 +753,7 @@
     }
   ],
   "footerNote": "Independent of the organizations cited in the handover guidance.",
+  "attribution": false,
   "freeFirstLaunch": {
     "reason": "no_domain",
     "deferred": [
@@ -761,7 +762,6 @@
       "payment_platform"
     ]
   },
-  "attribution": false,
   "analyticsTags": {
     "ga4": "G-FHCNWKBD8P"
   }
